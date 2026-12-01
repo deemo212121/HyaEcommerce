@@ -89,7 +89,7 @@ export default async function GuidePage() {
     {
       done: siteUrl.startsWith("https://"),
       title: "Go live on Cloudflare",
-      body: "npx wrangler login → npx wrangler secret put SUPABASE_SECRET_KEY → npm run deploy. Then add your domain in Cloudflare → Workers → from-hya-shop → Domains & Routes, and set NEXT_PUBLIC_SITE_URL to it.",
+      body: "npx wrangler login → npx wrangler secret put SUPABASE_SECRET_KEY → npm run deploy. Then add your domain in Cloudflare → Workers → hyaecommerce → Domains & Routes, and set NEXT_PUBLIC_SITE_URL to it.",
     },
     {
       done: settings.accepting_orders && Boolean(settings.gcash_qr_path),

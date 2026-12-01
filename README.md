@@ -44,7 +44,7 @@ npx wrangler secret put SUPABASE_SECRET_KEY
 npm run deploy
 ```
 
-Set `NEXT_PUBLIC_SITE_URL` to the production URL in `wrangler.jsonc` → `vars`. Then attach a custom domain under Cloudflare → Workers → *from-hya-shop* → Settings → Domains & Routes.
+Set `NEXT_PUBLIC_SITE_URL` to the production URL in `wrangler.jsonc` → `vars`. Then attach a custom domain under Cloudflare → Workers → *hyaecommerce* → Settings → Domains & Routes.
 
 ## Scripts
 
