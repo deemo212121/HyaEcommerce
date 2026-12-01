@@ -17,8 +17,17 @@ export function LoginForm({ next }: { next?: string }) {
       <Notice state={state} />
       <input type="hidden" name="next" value={next ?? ""} />
       <div>
-        <label htmlFor="email" className="label">Email</label>
-        <input id="email" name="email" type="email" autoComplete="email" required className="input" />
+        <label htmlFor="identifier" className="label">Email or username</label>
+        <input
+          id="identifier"
+          name="identifier"
+          type="text"
+          autoComplete="username"
+          autoCapitalize="none"
+          spellCheck={false}
+          required
+          className="input"
+        />
       </div>
       <div>
         <div className="flex items-center justify-between">

@@ -17,7 +17,7 @@ export default async function AdminLoginPage({ searchParams }: PageProps<"/admin
             <span className="font-display text-xl font-semibold">Hya Admin</span>
           </div>
           <h1 className="mt-5 font-display text-2xl">Sign in</h1>
-          <p className="mt-1 text-sm text-muted">Use your admin username.</p>
+          <p className="mt-1 text-sm text-muted">Use your admin username (or email).</p>
           <div className="mt-6">
             <AdminLoginForm next={next} />
           </div>

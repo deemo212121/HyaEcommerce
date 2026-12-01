@@ -20,43 +20,33 @@ async function siteUrl() {
   return process.env.NEXT_PUBLIC_SITE_URL ?? (host ? `${proto}://${host}` : "http://localhost:3000");
 }
 
-export async function signIn(_: AuthState, formData: FormData): Promise<AuthState> {
-  const email = String(formData.get("email") ?? "").trim();
-  const password = String(formData.get("password") ?? "");
-  if (!email || !password) return { error: "Enter your email and password." };
-  const supabase = await createClient();
-  const { data, error } = await supabase.auth.signInWithPassword({ email, password });
-  if (error) return { error: error.message === "Email not confirmed" ? "Please confirm your email first — check your inbox." : "Wrong email or password." };
-  // Admin accounts must use the username sign-in.
-  const { data: profile } = await supabase.from("profiles").select("role").eq("id", data.user.id).single();
-  if (profile?.role === "admin") {
-    await supabase.auth.signOut();
-    return { error: "Admin accounts sign in with a username at /admin-login." };
-  }
-  redirect(safeNext(formData.get("next")));
+/** Accepts an email or a username. Usernames are resolved to the account email on the server. */
+async function resolveLoginEmail(identifier: string) {
+  if (identifier.includes("@")) return identifier;
+  const username = identifier.toLowerCase();
+  if (!/^[a-z0-9_.]{3,30}$/.test(username)) return null;
+  const { data } = await createAdminClient().from("profiles").select("email").eq("username", username).maybeSingle();
+  return data?.email ?? null;
 }
 
-export async function adminSignIn(_: AuthState, formData: FormData): Promise<AuthState> {
-  const username = String(formData.get("username") ?? "").trim().toLowerCase();
+export async function signIn(_: AuthState, formData: FormData): Promise<AuthState> {
+  const identifier = String(formData.get("identifier") ?? formData.get("email") ?? "").trim();
   const password = String(formData.get("password") ?? "");
-  const fail = { error: "Wrong username or password." };
-  if (!/^[a-z0-9_.]{3,30}$/.test(username) || !password) return fail;
+  const fail = { error: "Wrong email/username or password." };
+  if (!identifier || !password) return { error: "Enter your email or username and password." };
 
-  // Look up the hidden login email for this admin username (server only).
-  const admin = createAdminClient();
-  const { data: row } = await admin
-    .from("profiles")
-    .select("email")
-    .eq("username", username)
-    .eq("role", "admin")
-    .maybeSingle();
-  if (!row?.email) return fail;
+  const email = await resolveLoginEmail(identifier);
+  if (!email) return fail;
 
   const supabase = await createClient();
-  const { error } = await supabase.auth.signInWithPassword({ email: row.email, password });
-  if (error) return fail;
-  const next = String(formData.get("next") ?? "");
-  redirect(next.startsWith("/admin") ? next : "/admin");
+  const { data, error } = await supabase.auth.signInWithPassword({ email, password });
+  if (error) return error.message === "Email not confirmed" ? { error: "Please confirm your email first — check your inbox." } : fail;
+
+  // Admins land in the dashboard unless they were heading somewhere specific.
+  const { data: profile } = await supabase.from("profiles").select("role").eq("id", data.user.id).single();
+  const next = formData.get("next");
+  if (profile?.role === "admin" && !(typeof next === "string" && next.startsWith("/"))) redirect("/admin");
+  redirect(safeNext(next));
 }
 
 const signUpSchema = z.object({

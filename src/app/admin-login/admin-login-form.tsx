@@ -1,10 +1,10 @@
 "use client";
 
 import { useActionState } from "react";
-import { adminSignIn } from "../(shop)/(auth)/actions";
+import { signIn } from "../(shop)/(auth)/actions";
 
 export function AdminLoginForm({ next }: { next?: string }) {
-  const [state, action, pending] = useActionState(adminSignIn, {});
+  const [state, action, pending] = useActionState(signIn, {});
   return (
     <form action={action} className="space-y-4">
       {state.error && (
@@ -12,10 +12,10 @@ export function AdminLoginForm({ next }: { next?: string }) {
           {state.error}
         </p>
       )}
-      <input type="hidden" name="next" value={next ?? ""} />
+      <input type="hidden" name="next" value={next?.startsWith("/admin") ? next : "/admin"} />
       <div>
-        <label htmlFor="username" className="label">Username</label>
-        <input id="username" name="username" autoComplete="username" autoCapitalize="none" spellCheck={false} required className="input" />
+        <label htmlFor="identifier" className="label">Username or email</label>
+        <input id="identifier" name="identifier" autoComplete="username" autoCapitalize="none" spellCheck={false} required className="input" />
       </div>
       <div>
         <label htmlFor="password" className="label">Password</label>
