@@ -1,0 +1,756 @@
+{
+  "categories": [
+    {
+      "slug": "sticker-sheet",
+      "name": "Sticker Sheets",
+      "sort_order": 1
+    },
+    {
+      "slug": "washi-tape",
+      "name": "Washi Tape",
+      "sort_order": 2
+    },
+    {
+      "slug": "memos-paper",
+      "name": "Memos & Paper",
+      "sort_order": 3
+    },
+    {
+      "slug": "journaling-charms",
+      "name": "Journaling Charms",
+      "sort_order": 4
+    },
+    {
+      "slug": "prints-calendars",
+      "name": "Prints & Calendars",
+      "sort_order": 5
+    },
+    {
+      "slug": "misc-extras",
+      "name": "Misc. & Extras",
+      "sort_order": 6
+    }
+  ],
+  "products": [
+    {
+      "jotform_pid": "1048",
+      "name": "2027 Calendar Art Print",
+      "category": "prints-calendars",
+      "description": "Size: A3\nMaterial: Matte or Glossy",
+      "option_names": [
+        "Material"
+      ],
+      "is_featured": true,
+      "is_preorder": false,
+      "sort_order": 1,
+      "variants": [
+        {
+          "options": {
+            "Material": "Glossy"
+          },
+          "price": 270,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Material": "Matte"
+          },
+          "price": 270,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/ig_posting_products_41fded6f0579279eb57891fc9cc967d4.png"
+      ]
+    },
+    {
+      "jotform_pid": "1052",
+      "name": "Days & Details Journaling Charm",
+      "category": "journaling-charms",
+      "description": "A charming addition to your journaling days!\nApprox. 2.3 cm design size\n4 designs available\nIndividually made wooden bases\nEach wooden base may vary slightly in size and appearance, making every piece a little unique. ♡",
+      "option_names": [
+        "Design"
+      ],
+      "is_featured": true,
+      "is_preorder": true,
+      "sort_order": 2,
+      "variants": [
+        {
+          "options": {
+            "Design": "Goodnight"
+          },
+          "price": 279,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Design": "At home"
+          },
+          "price": 279,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Design": "Coffee & Journal"
+          },
+          "price": 279,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Design": "Happy Mail"
+          },
+          "price": 279,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/937441397_29218038114543969_7864161832312750247_n_4700c221c9477390f7b64a4d20dea45a.jpg",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/938776338_1962745235109550_2289815458417542614_n_fb496866b498f2a15f50606962fbb380.jpg",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/935406320_2419322092176191_9001137517100707539_n_aaab16ea7a63a2c237d69d0076118568.jpg",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/939621710_1744548423765279_3392892340884599130_n_49647697c599a6bcf139fc25ad884471.jpg"
+      ]
+    },
+    {
+      "jotform_pid": "1027",
+      "name": "DS01 - Softly, Always",
+      "category": "sticker-sheet",
+      "description": "˚₊‧ DECO STICKER\n୨୧ 9 × 14 cm\nMaterial: Glitter Vinyl Matte",
+      "option_names": [],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 3,
+      "variants": [
+        {
+          "options": {},
+          "price": 85,
+          "max_per_order": 5,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/journal_revamp_print_3a91408eacc93554b548d10bfc6efebd.png"
+      ]
+    },
+    {
+      "jotform_pid": "1028",
+      "name": "DS03 - Dear Somewhere",
+      "category": "sticker-sheet",
+      "description": "˚₊‧ DECO STICKER\n୨୧ 9 × 14 cm",
+      "option_names": [
+        "Material"
+      ],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 4,
+      "variants": [
+        {
+          "options": {
+            "Material": "Vinyl Glossy - Clear Backing"
+          },
+          "price": 120,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Material": "Vinyl Matte"
+          },
+          "price": 85,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/travel_0748064d126f119380bc41564287d2cb.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/wenyea_same_size_10x15cm_306a757a07ca813354b03726bfe9b023.png"
+      ]
+    },
+    {
+      "jotform_pid": "1017",
+      "name": "DS02 - Hydrangeas",
+      "category": "sticker-sheet",
+      "description": "˚₊‧ DECO STICKER\n୨୧ 9 × 14 cm",
+      "option_names": [
+        "Material"
+      ],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 5,
+      "variants": [
+        {
+          "options": {
+            "Material": "Vinyl Glossy - Clear Backing"
+          },
+          "price": 120,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/wenyea_same_size_10x15cm_1_d629a9fe86605998edb0938691fc0a7c.png"
+      ]
+    },
+    {
+      "jotform_pid": "1029",
+      "name": "DS04 - Sent on Wings",
+      "category": "sticker-sheet",
+      "description": "˚₊‧ DECO STICKER\n୨୧ 9 × 14 cm",
+      "option_names": [
+        "Material"
+      ],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 6,
+      "variants": [
+        {
+          "options": {
+            "Material": "Vinyl Glossy - Clear Backing"
+          },
+          "price": 120,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Material": "Vinyl Matte"
+          },
+          "price": 85,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/wenyea_same_size_10x15cm_1_67e277fb68a145c8fda93bd3b44acba9.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/ig_posting_products_69b90ed389ea541700ffaa756778cddf.png"
+      ]
+    },
+    {
+      "jotform_pid": "1030",
+      "name": "DS05 - Matcha Days",
+      "category": "sticker-sheet",
+      "description": "˚₊‧ DECO STICKER\n୨୧ 9 × 14 cm",
+      "option_names": [
+        "Material"
+      ],
+      "is_featured": true,
+      "is_preorder": false,
+      "sort_order": 7,
+      "variants": [
+        {
+          "options": {
+            "Material": "Vinyl Glossy - Clear Backing"
+          },
+          "price": 120,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Material": "Vinyl Matte"
+          },
+          "price": 85,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/wenyea_same_size_10x15cm_1_7341655e76746da4738f2af1e1a4b633.png"
+      ]
+    },
+    {
+      "jotform_pid": "1034",
+      "name": "DS06 - Among the Flowers",
+      "category": "sticker-sheet",
+      "description": "˚₊‧ DECO STICKER\n୨୧ 9 × 14 cm",
+      "option_names": [
+        "Material"
+      ],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 8,
+      "variants": [
+        {
+          "options": {
+            "Material": "Vinyl Glossy - Clear Backing"
+          },
+          "price": 120,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Material": "Vinyl Matte"
+          },
+          "price": 85,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/ig_posting_products_e7f40708f6df7be766e6934d7d885e55.png"
+      ]
+    },
+    {
+      "jotform_pid": "1023",
+      "name": "DS07 - Stationery Things",
+      "category": "sticker-sheet",
+      "description": "˚₊‧ DECO STICKER\n୨୧ 9 × 14 cm",
+      "option_names": [
+        "Material"
+      ],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 9,
+      "variants": [
+        {
+          "options": {
+            "Material": "Vinyl Glossy - Clear Backing"
+          },
+          "price": 120,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Material": "Vinyl Matte"
+          },
+          "price": 85,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/ig_posting_products_72465f909f704f2849615d722847c4c6.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/img_4269_c8a7b1b58104dbf320256861c27ceb50.jpeg"
+      ]
+    },
+    {
+      "jotform_pid": "1035",
+      "name": "DS08 - Flowers, Bloom",
+      "category": "sticker-sheet",
+      "description": "˚₊‧ DECO STICKER\n୨୧ 9 × 14 cm",
+      "option_names": [
+        "Material"
+      ],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 10,
+      "variants": [
+        {
+          "options": {
+            "Material": "Vinyl Glossy - Clear Backing"
+          },
+          "price": 120,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/ig_posting_products_e1ba98eadf0fe9604e7b8e5b81d9f35c.png"
+      ]
+    },
+    {
+      "jotform_pid": "1016",
+      "name": "Mails & Notes – Word Stickers",
+      "category": "sticker-sheet",
+      "description": "Inspired by letters, mails, and quiet messages\nMaterial: Vinyl (pearl glossy)\nColors: Blue, Brown",
+      "option_names": [
+        "Color"
+      ],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 11,
+      "variants": [
+        {
+          "options": {
+            "Color": "Dark Blue"
+          },
+          "price": 60,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Color": "Brown"
+          },
+          "price": 60,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/d_e029fc042cffdf3e14c80295d990e08c.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/a_236998d29a11035b8db4e3ccdb5950ad.png"
+      ]
+    },
+    {
+      "jotform_pid": "1025",
+      "name": "Words Sticker",
+      "category": "sticker-sheet",
+      "description": "A collection of words, phrases and fragments for your creative everyday\n1 For keepsake\n2 Life Lately\n3 Cafe Diaries\n4 Adventure in Pieces",
+      "option_names": [
+        "Set",
+        "Type"
+      ],
+      "is_featured": true,
+      "is_preorder": false,
+      "sort_order": 12,
+      "variants": [
+        {
+          "options": {
+            "Set": "Keep",
+            "Type": "Paper Glossy"
+          },
+          "price": 49,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Keep",
+            "Type": "Paper Matte"
+          },
+          "price": 49,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Life",
+            "Type": "Paper Glossy"
+          },
+          "price": 49,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Life",
+            "Type": "Paper Matte"
+          },
+          "price": 49,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Cafe",
+            "Type": "Paper Glossy"
+          },
+          "price": 49,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Cafe",
+            "Type": "Paper Matte"
+          },
+          "price": 49,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Adventure",
+            "Type": "Paper Glossy"
+          },
+          "price": 49,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Adventure",
+            "Type": "Paper Matte"
+          },
+          "price": 49,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Word Set - Glossy",
+            "Type": "Paper Glossy"
+          },
+          "price": 180,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Word Set - Glossy",
+            "Type": "Paper Matte"
+          },
+          "price": 180,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Word Set - Matte",
+            "Type": "Paper Glossy"
+          },
+          "price": 180,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Set": "Word Set - Matte",
+            "Type": "Paper Matte"
+          },
+          "price": 180,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/img_4229_c032977f8a601c7aecb7ea26148aeab8.jpeg",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/911686016_1162443689461762_7160145891781317367_n_7c7b25ed5cec786effe1a2b59c25318d.jpg",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/4_77b491ec84d0a1b5bd95074eb152c01b.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/3_5c4abf4a75f173725e46dd4783e699e0.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/2_0e667aa41ef4046c0ec58748033d309a.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/1_6fcf921b03fb76c1530b435435d859dd.png"
+      ]
+    },
+    {
+      "jotform_pid": "1049",
+      "name": "DS09 - Little Luck",
+      "category": "sticker-sheet",
+      "description": "˚₊‧ DECO STICKER\n୨୧ Size: 9 × 14 cm\n୨୧ Material: Matte Vinyl\n୨୧ Finish: Holographic Lamination",
+      "option_names": [],
+      "is_featured": true,
+      "is_preorder": false,
+      "sort_order": 13,
+      "variants": [
+        {
+          "options": {},
+          "price": 120,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/little_luck_035876499e8cce778e3f2eebd97f39f3.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/924065425_1170704752077172_2752440690938811343_n_708380d0cef0c141e2bfcde8c4562a36.jpg",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/923760533_1002309912363838_6027183296935675634_n_a48dc35619d19376cda282c2d7a6caa5.jpg"
+      ]
+    },
+    {
+      "jotform_pid": "1050",
+      "name": "Weekly Sticker",
+      "category": "sticker-sheet",
+      "description": "9x14 cm\nWashi Sticker",
+      "option_names": [],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 14,
+      "variants": [
+        {
+          "options": {},
+          "price": 120,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/low_9f6dbbd5f61d4b0437affcf3c8596b91.png"
+      ]
+    },
+    {
+      "jotform_pid": "1053",
+      "name": "DS09 - Merry Days",
+      "category": "sticker-sheet",
+      "description": "Material: Vinyl Glitter Matte",
+      "option_names": [],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 15,
+      "variants": [
+        {
+          "options": {},
+          "price": 85,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/i_48ac611741ad47abe6c26e9ab834d9ed.png"
+      ]
+    },
+    {
+      "jotform_pid": "1031",
+      "name": "In Bloom - Washi Tape",
+      "category": "washi-tape",
+      "description": "Washi Tape\n15mmx10m",
+      "option_names": [],
+      "is_featured": true,
+      "is_preorder": false,
+      "sort_order": 16,
+      "variants": [
+        {
+          "options": {},
+          "price": 200,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/1_e63d4ac5385ee9a49e9d4777cf559251.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/2_b78a341737603c44357644f800bddf91.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/3_4f61066af7eccc1059ca9bea8378d83c.png"
+      ]
+    },
+    {
+      "jotform_pid": "1032",
+      "name": "My Dearest - Washi Tape",
+      "category": "washi-tape",
+      "description": "Washi Tape\n20mmx10m",
+      "option_names": [],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 17,
+      "variants": [
+        {
+          "options": {},
+          "price": 220,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/4_c124549128c394710960f901ed4efd5a.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/7_aa2c631edea2181b90164503b3c1d976.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/6_1891167c5622ceb9c505f4b1ea562e88.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/5_9bb59d48973a2518a647de9a16d8b6a0.png"
+      ]
+    },
+    {
+      "jotform_pid": "1033",
+      "name": "Slow Life - Washi Tape",
+      "category": "washi-tape",
+      "description": "Washi Tape\n20mmx10m",
+      "option_names": [],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 18,
+      "variants": [
+        {
+          "options": {},
+          "price": 220,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/kt_a28c6fe8a619b9063d7e179aceeb8c9e.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/9_ae87ee01ce895c97d3fe9d326e7e7c73.png"
+      ]
+    },
+    {
+      "jotform_pid": "1020",
+      "name": "Life's Note",
+      "category": "memos-paper",
+      "description": "A quiet place for your everyday thoughts, reminders, and little pieces of life.\nMaterial: Special Paper\nQuantity: 24 pcs",
+      "option_names": [],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 19,
+      "variants": [
+        {
+          "options": {},
+          "price": 110,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/life_notes_154965ee3fe4ebf3c64bc1d8009ce283.jpg"
+      ]
+    },
+    {
+      "jotform_pid": "1019",
+      "name": "Traveler's Note – Note Paper",
+      "category": "memos-paper",
+      "description": "Keep a record of your journeys and little adventures.\nPerfect for journaling, mementos, or capturing moments along the way.\nMaterial: Special Paper\nQuantity: 20 pcs",
+      "option_names": [
+        "Design"
+      ],
+      "is_featured": true,
+      "is_preorder": false,
+      "sort_order": 20,
+      "variants": [
+        {
+          "options": {
+            "Design": "Record your travel"
+          },
+          "price": 149,
+          "max_per_order": 10,
+          "stock": null
+        },
+        {
+          "options": {
+            "Design": "A note to remember"
+          },
+          "price": 149,
+          "max_per_order": 10,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/aaaaasasds_a15cc955cf4d4f57908ddf256e46fdcf.png",
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/eee_a4d0afe1ae67d121ca80f978f09d2464.png"
+      ]
+    },
+    {
+      "jotform_pid": "1043",
+      "name": "Mood & Weather Logs",
+      "category": "memos-paper",
+      "description": "Little logs for tracking your moods and the weather.\nMaterial: Special Paper\nQuantity: 10 sheets; 2 colors",
+      "option_names": [],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 21,
+      "variants": [
+        {
+          "options": {},
+          "price": 80,
+          "max_per_order": 5,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/ig_posting_products_ee4b0a02deaf7ebaf274fe8d99659024.png"
+      ]
+    },
+    {
+      "jotform_pid": "1037",
+      "name": "Oopsie Pack",
+      "category": "misc-extras",
+      "description": "A bundle of happy accidents! ♡ Each pack comes with a random mix of stickers and papers, including discontinued designs, test prints, and miscut pieces. Some may have uneven cuts, slight printing variations, or minor imperfections, but everything is still perfectly usable for your journaling and crafting adventures.\nPack contents may be the same or different, so there's always a surprise waiting inside! ୨୧",
+      "option_names": [],
+      "is_featured": false,
+      "is_preorder": false,
+      "sort_order": 22,
+      "variants": [
+        {
+          "options": {},
+          "price": 89,
+          "max_per_order": 2,
+          "stock": null
+        }
+      ],
+      "images": [
+        "https://www.jotform.com/uploads/hyadeguzman33/form_files/screenshot_2026_03_17_121905_0a63fb1229e8238f4488d9d2f68cb115.png"
+      ]
+    }
+  ]
+}

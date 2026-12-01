@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fbf6ee;
+  --color-paper: #fffdf9;
+  --color-ink: #3a302b;
+  --color-muted: #8a7b71;
+  --color-line: #eadfd2;
+  --color-rose: #c98d86;
+  --color-rose-deep: #a5665f;
+  --color-blush: #f6e3de;
+  --color-sage: #9aae95;
+  --color-sage-deep: #61775b;
+  --color-mint: #e5ede1;
+  --color-butter: #f3e4c3;
+  --color-danger: #b4483c;
+
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 1.25rem;
+  --shadow-soft: 0 1px 2px rgb(58 48 43 / 0.04), 0 8px 24px -12px rgb(58 48 43 / 0.18);
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-blush);
+}
+
+/* Subtle paper grain on the page background */
+.paper-bg {
+  background-color: var(--color-cream);
+  background-image: radial-gradient(rgb(58 48 43 / 0.035) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold tracking-wide transition
+    focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-deep disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-ink text-cream hover:bg-rose-deep;
+}
+@utility btn-rose {
+  @apply btn bg-rose-deep text-white hover:bg-ink;
+}
+@utility btn-ghost {
+  @apply btn border border-line bg-paper text-ink hover:border-ink;
+}
+@utility btn-danger {
+  @apply btn border border-danger/30 bg-paper text-danger hover:bg-danger hover:text-white;
+}
+@utility card {
+  @apply rounded-[var(--radius-card)] border border-line bg-paper shadow-[var(--shadow-soft)];
+}
+@utility input {
+  @apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-[15px] text-ink placeholder:text-muted/70
+    outline-none transition focus:border-rose-deep focus:ring-4 focus:ring-blush;
+}
+@utility label {
+  @apply mb-1.5 block text-sm font-semibold text-ink;
+}
+@utility chip {
+  @apply inline-flex items-center gap-1 rounded-full border border-line bg-paper px-3.5 py-1.5 text-sm font-semibold text-ink transition hover:border-ink;
+}
+@utility chip-active {
+  @apply border-ink bg-ink text-cream hover:border-ink;
+}
+@utility eyebrow {
+  @apply text-xs font-bold uppercase tracking-[0.18em] text-rose-deep;
+}
